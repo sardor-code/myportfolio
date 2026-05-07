@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="logo">Portfolio<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">Haqida</a></li>
+      <li><a href="#skills">Ko'nikmalar</a></li>
+      <li><a href="#projects">Loyihalar</a></li>
+      <li><a href="#contact">Aloqa</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">Haqida</a></li>
+      <li><a href="#skills" class="mobile-link">Ko'nikmalar</a></li>
+      <li><a href="#projects" class="mobile-link">Loyihalar</a></li>
+      <li><a href="#contact" class="mobile-link">Aloqa</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+ <!-- HERO -->
+<section id="about" class="hero">
+  <div class="hero-left reveal">
+    
+    <div class="hero-tag">
+      <span class="dot"></span>
+      Ishga tayyor
+    </div>
+
+    <h1>
+      Salom, men — Frontend &amp; Backend Developer
+    </h1>
+
+    <p>
+      Zamonaviy va samarali web ilovalar yarataman.
+      Foydalanuvchi tajribasini muhim deb bilaman va
+      har bir loyihaga mas'uliyat bilan yondashaman.
+    </p>
+
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="scrollTo('projects')">
+        Loyihalarni ko'rish
+      </button>
+
+      <button class="btn-outline" onclick="scrollTo('contact')">
+        Bog'lanish
+      </button>
+    </div>
+
+  </div>
+
+  <!-- IMAGE -->
+  <div class="hero-right reveal reveal-delay">
+
+    <div class="profile-image">
+      <img 
+        src="data:image/jpeg;base64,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"
+
+        alt="Developer"
+      />
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-num">2<span>+</span></div>
+      <div class="stat-label">Yillik tajriba</div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-num">10<span>+</span></div>
+      <div class="stat-label">Yaratilgan loyihalar</div>
+    </div>
+
+    <div class="stat-card stat-dark">
+      <div class="stat-num gold">∞</div>
+      <div class="stat-label light">O'rganishga ishtiyoq</div>
+    </div>
+
+  </div>
+</section>
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-label">Texnologiyalar</div>
+    <h2 class="section-title">Ko'nikma va asboblar</h2>
+    <p class="section-sub">Frontend va backend sohalarda keng tajribaga egaman. Zamonaviy texnologiyalar bilan ishlashni yaxshi ko'raman.</p>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-icon">🎨</div>
+        <h3>Frontend</h3>
+        <p>Chiroyli va tezkor UI yaratish</p>
+        <div class="skill-tags">
+          <span class="tag">HTML/CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">React</span>
+          <span class="tag">TypeScript</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">⚙️</div>
+        <h3>Backend</h3>
+        <p>Ishonchli server va API yaratish</p>
+        <div class="skill-tags">
+          <span class="tag">Node.js</span>
+          <span class="tag">Python</span>
+          <span class="tag">REST API</span>
+          <span class="tag">SQL</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">🛠️</div>
+        <h3>Asboblar</h3>
+        <p>Samarali ish uchun to'g'ri asboblar</p>
+        <div class="skill-tags">
+          <span class="tag">Git</span>
+          <span class="tag">Docker</span>
+          <span class="tag">VS Code</span>
+          <span class="tag">Linux</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider" />
+  <!-- PROJECTS -->
+<section id="projects">
+
+  <div class="section-label">Ishlarim</div>
+
+  <h2 class="section-title">Loyihalar</h2>
+
+  <p class="section-sub">
+    Quyida men ishtirok etgan va mustaqil yaratgan
+    loyihalardan namunalar.
+  </p>
+
+  <div class="projects-grid">
+
+    <!-- PROJECT 1 -->
+    <div class="project-card reveal">
+
+      <div class="project-thumb">
+        <img 
+          src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=1200&auto=format&fit=crop" 
+          alt="Project 1"
+        />
+      </div>
+
+      <div class="project-body">
+        <h3>E-commerce Platform</h3>
+
+        <p>
+          Online savdo platformasi. React va Node.js yordamida
+          ishlab chiqilgan zamonaviy web ilova.
+        </p>
+
+        <div class="project-links">
+          <a href="#" class="link-btn">Demo</a>
+          <a href="#" class="link-btn">GitHub</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- PROJECT 2 -->
+    <div class="project-card reveal">
+
+      <div class="project-thumb">
+        <img 
+          src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1200&auto=format&fit=crop" 
+          alt="Project 2"
+        />
+      </div>
+
+      <div class="project-body">
+        <h3>Dashboard System</h3>
+
+        <p>
+          Admin dashboard va analytics tizimi.
+          Tezkor va responsive interfeys bilan yaratilgan.
+        </p>
+
+        <div class="project-links">
+          <a href="#" class="link-btn">Demo</a>
+          <a href="#" class="link-btn">GitHub</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- PROJECT 3 -->
+    <div class="project-card reveal">
+
+      <div class="project-thumb">
+        <img 
+          src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop" 
+          alt="Project 3"
+        />
+      </div>
+
+      <div class="project-body">
+        <h3>Finance App</h3>
+
+        <p>
+          Moliyaviy hisob-kitob va statistikani boshqarish
+          uchun yaratilgan mobil-friendly platforma.
+        </p>
+
+        <div class="project-links">
+          <a href="#" class="link-btn">Demo</a>
+          <a href="#" class="link-btn">GitHub</a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-wrapper reveal">
+      <div class="contact-left">
+        <div class="section-label gold-label">Aloqa</div>
+        <h2>Gaplashaylik!</h2>
+        <p>Yangi loyiha, hamkorlik yoki shunchaki savol bo'lsa — men doim ochiqman.</p>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:email@example.com" class="contact-link">
+          <div class="ci">✉️</div>
+          email@example.com
+        </a>
+        <a href="https://github.com/username" target="_blank" class="contact-link">
+          <div class="ci">🐙</div>
+          github.com/sardor-code
+        </a>
+        <a href="https://t.me/username" target="_blank" class="contact-link">
+          <div class="ci">✈️</div>
+          @telegram_pain...
+        </a>
+        <a href="https://linkedin.com/in/username" target="_blank" class="contact-link">
+          <div class="ci">💼</div>
+          linkedin.com/in/username
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p> Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
